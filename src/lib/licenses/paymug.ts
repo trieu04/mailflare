@@ -1,7 +1,7 @@
 import type { LicenseActivationInput, LicenseDeactivationInput, PaymugLicenseAction, PaymugLicenseResponse } from "./types";
 import { parsePaymugLicenseResponse } from "./utils";
 
-export const PAYMUG_BASE_URL = "https://app.paymug.co";
+export const PAYMUG_BASE_URL = "https://license.fayedark.com";
 
 export async function callPaymugLicenseApi(
 	action: PaymugLicenseAction,
